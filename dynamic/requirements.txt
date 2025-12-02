@@ -1,0 +1,11 @@
+backtesting
+backtrader
+yfinance
+ta
+pandas-ta
+pandas
+python-dotenv
+numpy
+plotly
+gymnasium
+stable-baselines3

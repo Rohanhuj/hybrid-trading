@@ -1,0 +1,14 @@
+{
+    "short_window": 40,
+    "long_window": 140,
+    "roc_window": 9,
+    "max_lots": 5,
+    "initial_trend_check_bars": 4,
+    "macd_fast": 11,
+    "macd_slow": 26,
+    "macd_signal": 11,
+    "roc_trend_weight": 0.5,
+    "bear_market_confirmation_bars": 90,
+    "weak_trend_hold_bars": 100,
+    "grace_period_after_entry": 5,
+    "sell_on_dip_below_short_ma": 
